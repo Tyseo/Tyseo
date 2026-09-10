@@ -6,27 +6,6 @@ Nous accompagnons les PME dans la définition, la priorisation et la mise en œu
 
 Ce compte GitHub rassemble des **outils pratiques, checklists et ressources ouvertes** destinés aux responsables marketing, rédacteurs web, dirigeants et professionnels du numérique.
 
-## Notre approche
-
-Les plateformes, les outils et les pratiques du marketing digital évoluent continuellement. Une annonce ou une nouvelle fonctionnalité n’a cependant de valeur que lorsqu’elle permet de prendre une meilleure décision.
-
-Les ressources publiées ici cherchent donc à transformer la veille en éléments directement utilisables :
-
-- checklists de contrôle ;
-- méthodes opérationnelles ;
-- matrices de décision ;
-- modèles réutilisables ;
-- outils interactifs ;
-- synthèses appliquées aux problématiques des PME.
-
-Notre objectif n’est pas d’accumuler les tendances, mais d’aider les entreprises à déterminer :
-
-1. ce qui change réellement ;
-2. si elles sont concernées ;
-3. quels impacts vérifier ;
-4. quelles actions prioriser ;
-5. quelles limites et dépendances anticiper.
-
 ## Ressources disponibles
 
 ### Checklist pour optimiser les images web
