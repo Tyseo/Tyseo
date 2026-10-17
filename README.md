@@ -45,6 +45,28 @@ Elle aborde notamment :
 **Dépôt :** [Tyseo/checklist-avant-publication](https://github.com/Tyseo/checklist-avant-publication)  
 **Utiliser la checklist :** [tyseo.github.io/checklist-avant-publication](https://tyseo.github.io/checklist-avant-publication/)
 
+---
+
+### Checklist de vérification d'un leadmagnet
+
+Une checklist interactive pour auditer et améliorer votre lead magnet.
+
+Elle aborde notamment :
+
+- Titre avec promesse claire
+- Désirabilité
+- Spécificité
+- Congruence et lien avec l'offre principale
+- Rapidité
+- Contenu facile et fluide à consommer
+- CTA pertinent, convaincant et visible
+- Médias
+- Exhaustivité
+- Cohérence.
+
+**Dépôt :** [Tyseo/checklist-leadmagnet](https://github.com/Tyseo/checklist-leadmagnet/)  
+**Utiliser la checklist :** [tyseo.github.io/checklist-leadmagnet/](https://tyseo.github.io/checklist-leadmagnet/)
+
 ## Domaines d’expertise
 
 Les ressources publiées par Tyseo s’inscrivent principalement dans les domaines suivants :
