@@ -67,6 +67,22 @@ Elle aborde notamment :
 **Dépôt :** [Tyseo/checklist-leadmagnet](https://github.com/Tyseo/checklist-leadmagnet/)  
 **Utiliser la checklist :** [tyseo.github.io/checklist-leadmagnet/](https://tyseo.github.io/checklist-leadmagnet/)
 
+---
+
+### Checklist avant publication d’une étude de cas
+
+Cette checklist aide les agences, consultants, responsables marketing et rédacteurs à contrôler quatre dimensions avant publication : :
+
+- la comparabilité du cas et la précision de la situation de départ ;
+- la distinction entre les contributions du client et du prestataire ;
+- la qualité de la mesure et la présentation des résultats ;
+- les limites d’interprétation et la validation du client.
+
+**Dépôt :** [Tyseo/checklist-etude-de-cas](https://github.com/Tyseo/checklist-etude-de-cas)  
+**Utiliser la checklist :** [tyseo.github.io/checklist-etude-de-cas/](https://tyseo.github.io/checklist-etude-de-cas/)
+
+---
+
 ## Domaines d’expertise
 
 Les ressources publiées par Tyseo s’inscrivent principalement dans les domaines suivants :
